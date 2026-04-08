@@ -1,30 +1,30 @@
 # Joomla CMS
 
-[![Website](https://img.shields.io/badge/Site%20Web-phpsources.net-007ACC?style=for-the-badge&logo=php&logoColor=white)](https://phpsources.net)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+<img src="https://github.com/PHP-Sources/.github/raw/main/logos/joomla.webp" width="48" height="48" alt="Joomla">
 
-**Joomla!** – L’un des CMS open source les plus puissants et flexibles en PHP.
+**Joomla 6.0.4** – L’un des CMS open source les plus puissants et flexibles du marché.
 
-### Fonctionnalités principales
+### Points forts
 - Système de gestion de contenu complet et hautement extensible
-- Templates professionnels et éditeur visuel
-- Gestion multi-sites, utilisateurs, ACL avancé
-- Composants, modules, plugins (écosystème très riche)
+- Templates professionnels et éditeur visuel avancé
+- Gestion multi-sites, utilisateurs et ACL sophistiqué
 - SEO-friendly nativement
+- Écosystème de extensions très riche
 
-### 📥 Version miroir sur GitHub
+### 📥 Accès rapide aux fichiers
 
-Cette version est une **miroir** du script disponible sur phpsources.net.
+**Explorez rapidement les fichiers via notre explorateur :**
 
-**Pour télécharger la version complète la plus récente (6.0.4), obtenir le support et toutes les mises à jour :**
+👉 **[📂 Explorer Joomla 6.0.4](https://phpsources.net/x7g3p2.php?id=440&name=Joomla_6.0.4-Stable-FR-Full_Package.zip)**
 
-👉 **[Télécharger Joomla 6.0.4 sur phpsources.net](https://phpsources.net/script/php/cms/440-87_joomla,6.0.4)**
+**Et retrouvez la fiche complète, les mises à jour, le support et le téléchargement sur :**  
+👉 **[Joomla CMS sur phpsources.net](https://phpsources.net/script/php/cms/440-87_joomla,6.0.4)**
 
 ### Licence
-Ce projet est distribué sous licence **MIT**.
+Distribué sous licence **MIT** (core) / GPL (extensions).
 
 ### ⭐ Contribution
-Si ce dépôt vous est utile, n’hésitez pas à mettre une **star** ⭐ et à le **forker** !
+Si ce CMS puissant vous aide, n’hésitez pas à mettre une **star** ⭐ et à le **forker** !
 
 ---
 
