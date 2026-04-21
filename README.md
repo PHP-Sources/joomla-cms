@@ -2,29 +2,33 @@
 
 <img src="https://github.com/PHP-Sources/.github/raw/main/logos/joomla.webp" width="48" height="48" alt="Joomla">
 
-**Joomla 6.0.4** – L’un des CMS open source les plus puissants et flexibles du marché.
+**Joomla 6.1.0** – Le CMS open source puissant, flexible et professionnel.
 
-### Points forts
-- Système de gestion de contenu complet et hautement extensible
-- Templates professionnels et éditeur visuel avancé
-- Gestion multi-sites, utilisateurs et ACL sophistiqué
-- SEO-friendly nativement
-- Écosystème de extensions très riche
+### Points forts de cette version
+- Architecture moderne et hautement extensible
+- Gestion avancée des utilisateurs et des permissions
+- SEO et performance optimisés
+- Multilingue natif et multi-sites
+- Système de templates et d’extensions très riche
+- Idéal pour sites institutionnels, e-commerce et projets complexes
 
-### 📥 Accès rapide aux fichiers
+### 📥 Dernière version du script
 
 **Explorez rapidement les fichiers via notre explorateur :**
 
-👉 **[📂 Explorer Joomla 6.0.4](https://phpsources.net/x7g3p2.php?id=440&name=Joomla_6.0.4-Stable-FR-Full_Package.zip)**
+👉 **[📂 Explorer Joomla 6.1.0](https://phpsources.net/x7g3p2.php?id=440&name=Joomla_6.1.0-Stable-FR-Full_Package.zip)**
 
 **Et retrouvez la fiche complète, les mises à jour, le support et le téléchargement sur :**  
-👉 **[Joomla CMS sur phpsources.net](https://phpsources.net/script/php/cms/440-87_joomla,6.0.4)**
+👉 **[Joomla CMS sur phpsources.net](https://phpsources.net/script/php/cms/440-87_joomla,6.1.0)**
+
+### 📜 Anciennes versions
+- **Joomla 6.0.4** → [Fiche complète](https://phpsources.net/script/php/cms/440-87_joomla,6.0.4) | [Explorer les fichiers](https://phpsources.net/x7g3p2.php?id=440&name=Joomla_6.0.4-Stable-FR-Full_Package.zip)
 
 ### Licence
-Distribué sous licence **MIT** (core) / GPL (extensions).
+Distribué sous licence **GPL**.
 
 ### ⭐ Contribution
-Si ce CMS puissant vous aide, n’hésitez pas à mettre une **star** ⭐ et à le **forker** !
+Si Joomla vous aide à construire vos projets, n’hésitez pas à mettre une **star** ⭐ et à le **forker** !
 
 ---
 
